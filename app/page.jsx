@@ -1,12 +1,12 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 
 export default function HomePage() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
   useEffect(() => {
     const pages = ['home', 'services', 'portfolio', 'about', 'contract-ba'];
-    const navLinks = document.getElementById('navLinks');
-    const menuBtn = document.getElementById('menuBtn');
 
     function route() {
       let key = (window.location.hash || '#home').replace('#', '');
@@ -24,14 +24,13 @@ export default function HomePage() {
         a.classList.toggle('active', a.dataset.link === key);
       });
 
-      navLinks?.classList.remove('open');
+      setIsMenuOpen(false);
       window.scrollTo({ top: 0, behavior: 'instant' });
     }
 
     window.addEventListener('hashchange', route);
     route();
 
-    menuBtn?.addEventListener('click', () => navLinks?.classList.toggle('open'));
     document.getElementById('year').textContent = new Date().getFullYear();
 
     document.querySelectorAll('#filters .filter').forEach((btn) => {
@@ -180,10 +179,22 @@ export default function HomePage() {
             <span>ANVELT</span>
           </a>
           <nav>
-            <button className="menu-btn" id="menuBtn" aria-label="Toggle menu">
+            <button
+              type="button"
+              className="menu-btn"
+              id="menuBtn"
+              aria-label="Toggle menu"
+              aria-controls="navLinks"
+              aria-expanded={isMenuOpen}
+              onClick={() => setIsMenuOpen((open) => !open)}
+            >
               &#9776;
             </button>
-            <div className="nav-links" id="navLinks">
+            <div
+              className={`nav-links${isMenuOpen ? ' open' : ''}`}
+              id="navLinks"
+              onClick={() => setIsMenuOpen(false)}
+            >
               <a href="#home" data-link="home">Home</a>
               <a href="#services" data-link="services">Services</a>
               <a href="#portfolio" data-link="portfolio">Portfolio</a>
@@ -283,7 +294,7 @@ export default function HomePage() {
         </div>
 
         <div className="page" id="page-services">
-          <section className="hero" style={{ padding: '30px 0 70px' }}>
+          <section className="hero" style={{ padding: '15px 0 35px' }}>
             <div className="container">
               <span className="eyebrow">Services</span>
               <h1>Digital capability for <span>every stage of growth</span></h1>
@@ -376,7 +387,7 @@ export default function HomePage() {
         </div>
 
         <div className="page" id="page-portfolio">
-          <section className="hero" style={{ padding: '30px 0 70px' }}>
+          <section className="hero" style={{ padding: '15px 0 35px' }}>
             <div className="container">
               <span className="eyebrow">Portfolio</span>
               <h1>Selected <span>work &amp; outcomes</span></h1>
@@ -451,7 +462,7 @@ export default function HomePage() {
         </div>
 
         <div className="page" id="page-about">
-          <section className="hero" style={{ padding: '30px 0 70px' }}>
+          <section className="hero" style={{ padding: '15px 0 35px' }}>
             <div className="container">
               <span className="eyebrow">Anvelt</span>
               <h1>About <span>Anvelt</span></h1>
@@ -511,7 +522,7 @@ export default function HomePage() {
         </div>
 
         <div className="page" id="page-contract-ba">
-          <section className="hero" style={{ padding: '30px 0 70px' }}>
+          <section className="hero" style={{ padding: '15px 0 35px' }}>
             <div className="container">
               <span className="eyebrow">Contract Business Analysis</span>
               <h1>Senior BA support for <span>FinTech delivery</span></h1>

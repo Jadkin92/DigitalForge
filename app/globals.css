@@ -35,7 +35,7 @@ h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); margin-bottom: .6rem; }
 h3 { font-size: 1.2rem; margin-bottom: .5rem; }
 p { color: var(--muted); }
 .container { width: min(1140px, 92%); margin: 0 auto; }
-section { padding: 88px 0; }
+section { padding: 44px 0; }
 .eyebrow {
   display: inline-block; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase;
   color: var(--forge); font-weight: 600; margin-bottom: .9rem;
@@ -46,7 +46,7 @@ section { padding: 88px 0; }
 .grid-3 { grid-template-columns: repeat(3, 1fr); }
 .grid-4 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width:900px) { .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); } .grid-2 { grid-template-columns: 1fr; } }
-@media (max-width:600px) { .grid-3, .grid-4 { grid-template-columns: 1fr; } section { padding: 64px 0; } }
+@media (max-width:600px) { .grid-3, .grid-4 { grid-template-columns: 1fr; } section { padding: 32px 0; } }
 
 header {
   position: sticky; top: 0; z-index: 50; background: rgba(10,13,20,.82); backdrop-filter: blur(12px);
@@ -90,7 +90,7 @@ main { flex: 1; }
 .btn-row { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
 
 .hero {
-  position: relative; overflow: hidden; padding: 30px 0 100px; background:
+  position: relative; overflow: hidden; padding: 15px 0 50px; background:
     radial-gradient(900px 500px at 85% -10%, rgba(255,122,26,.18), transparent 60%),
     radial-gradient(700px 500px at -10% 20%, rgba(34,211,238,.12), transparent 60%),
     var(--bg);
