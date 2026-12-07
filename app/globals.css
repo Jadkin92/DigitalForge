@@ -55,13 +55,8 @@ header {
 .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--text); font-size: 1.05rem; letter-spacing: .02em; }
 .brand:hover { color: var(--text); }
-.brand-mark {
-  width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, var(--forge), var(--forge-2));
-  display: grid; place-items: center; color: #0a0d14; font-weight: 900; font-size: .95rem;
-}
 .brand-logo {
-  width: 40px; height: 40px; object-fit: contain; display: block; border-radius: 10px; background: rgba(255,255,255,.02);
-  box-shadow: 0 0 0 1px rgba(255,255,255,.04);
+  width: 52px; height: 36px; object-fit: contain; display: block;
 }
 .nav-links { display: flex; gap: 6px; align-items: center; }
 .nav-links a { color: var(--muted); padding: 8px 14px; border-radius: 999px; font-size: .95rem; font-weight: 500; }

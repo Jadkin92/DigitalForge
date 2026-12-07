@@ -175,9 +175,9 @@ export default function HomePage() {
     <>
       <header>
         <div className="container nav">
-          <a href="#home" className="brand" aria-label="The Digital Forge home">
-            <img src="/Images/Logo.png" alt="The Digital Forge logo" className="brand-logo" />
-            <span>THE DIGITAL FORGE</span>
+          <a href="#home" className="brand" aria-label="Anvelt home">
+            <img src="/Images/Anvelt-logo.png" alt="Anvelt logo" className="brand-logo" />
+            <span>ANVELT</span>
           </a>
           <nav>
             <button className="menu-btn" id="menuBtn" aria-label="Toggle menu">
@@ -187,7 +187,7 @@ export default function HomePage() {
               <a href="#home" data-link="home">Home</a>
               <a href="#services" data-link="services">Services</a>
               <a href="#portfolio" data-link="portfolio">Portfolio</a>
-              <a href="#about" data-link="about">Digital Forge</a>
+              <a href="#about" data-link="about">About Anvelt</a>
               <a href="#contract-ba" data-link="contract-ba">Contract BA Work</a>
               <a href="#contact" className="nav-cta">Get in Touch</a>
             </div>
@@ -205,7 +205,7 @@ export default function HomePage() {
                 <span>Forged for growth.</span>
               </h1>
               <p className="lead" style={{ marginTop: '22px' }}>
-                The Digital Forge helps small and medium businesses look credible online, run more efficiently and manage customers with purpose-built tools. We also supply experienced Business Analysts to FinTech organisations that need delivery certainty.
+                Anvelt helps small and medium businesses look credible online, run more efficiently and manage customers with purpose-built tools. We also supply experienced Business Analysts to FinTech organisations that need delivery certainty.
               </p>
               <div className="btn-row">
                 <a href="#services" className="btn">Explore Services</a>
@@ -453,8 +453,8 @@ export default function HomePage() {
         <div className="page" id="page-about">
           <section className="hero" style={{ padding: '30px 0 70px' }}>
             <div className="container">
-              <span className="eyebrow">Digital Forge</span>
-              <h1>About <span>The Digital Forge</span></h1>
+              <span className="eyebrow">Anvelt</span>
+              <h1>About <span>Anvelt</span></h1>
               <p className="lead" style={{ marginTop: '20px' }}>We are a digital services company built on a simple belief: good technology should make businesses calmer, not more complicated.</p>
             </div>
           </section>
@@ -464,7 +464,7 @@ export default function HomePage() {
               <div>
                 <span className="eyebrow">Our Story</span>
                 <h2>Analysis-led. Delivery-focused.</h2>
-                <p className="lead">The Digital Forge was founded by a Business Analyst with eight years' experience across software delivery, operational improvement, data analysis and product management.</p>
+                <p className="lead">Anvelt was founded by a Business Analyst with eight years' experience across software delivery, operational improvement, data analysis and product management.</p>
                 <p style={{ marginTop: '16px' }}>Much of that career has been spent in Financial Services, working at the intersection of technology and operations. That experience shapes how we work: we define the problem clearly, test our assumptions with data and deliver in controlled steps.</p>
                 <p style={{ marginTop: '16px' }}>We bring that same rigour to smaller businesses, where it matters just as much, and to FinTech teams who need analysts who understand regulation, risk and real-world process.</p>
               </div>
@@ -579,7 +579,7 @@ export default function HomePage() {
                 <p className="lead">Choose the area you would like to discuss and send us a few details. We will reply within one working day.</p>
                 <div className="info-item">
                   <div className="icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" /><path d="M4 6l8 7 8-7" /></svg></div>
-                  <div><strong>Email</strong><span>hello@thedigitalforge.co.uk</span></div>
+                  <div><strong>Email</strong><span>hello@anvelt.co.uk</span></div>
                 </div>
                 <div className="info-item">
                   <div className="icon cyan"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" /></svg></div>
@@ -652,8 +652,8 @@ export default function HomePage() {
           <div className="foot-grid">
             <div>
               <a href="#home" className="brand" style={{ marginBottom: '14px' }}>
-                <img src="/Images/Logo.png" alt="The Digital Forge logo" className="brand-logo" />
-                <span>THE DIGITAL FORGE</span>
+                <img src="/Images/Anvelt-logo.png" alt="Anvelt logo" className="brand-logo" />
+                <span>ANVELT</span>
               </a>
               <p>Websites, operational improvement and subscription software for small and medium businesses. Contract Business Analysis for FinTech.</p>
             </div>
@@ -665,18 +665,18 @@ export default function HomePage() {
             </div>
             <div>
               <h4>Company</h4>
-              <a href="#about">Digital Forge</a>
+              <a href="#about">About Anvelt</a>
               <a href="#contract-ba">Contract BA Work</a>
               <a href="#contact">Contact</a>
             </div>
             <div>
               <h4>Get in touch</h4>
               <a href="#contact">Send a request</a>
-              <a href="mailto:hello@thedigitalforge.co.uk">hello@thedigitalforge.co.uk</a>
+              <a href="mailto:hello@anvelt.co.uk">hello@anvelt.co.uk</a>
             </div>
           </div>
           <div className="foot-bottom">
-            <span>&copy; <span id="year" /> The Digital Forge. All rights reserved.</span>
+            <span>&copy; <span id="year" /> Anvelt. All rights reserved.</span>
             <span>Privacy &middot; Terms</span>
           </div>
         </div>
